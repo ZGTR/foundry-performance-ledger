@@ -34,6 +34,8 @@ LAND_ONCE = {
     "zgtr/foundry-wingman": "main", "zgtr/foundry-workflow": "main", "zgtr/mshaker-alphazed-workspace": "main",
     "zgtr/mshaker-foundry-services": "main", "developeralphazed/alphazed-content-graph": "main",
     "developeralphazed/alphazed-database": "master",
+    "zgtr/foundry-identity": "main", "zgtr/foundry-library-graph": "main", "zgtr/foundry-performance-ledger": "main",
+    "zgtr/mshaker-shepherd-workspace": "main",
 }
 PROMOTE = {"zgtr/foundry-mobileapps": "npm run promote:main -- <sha> --apply",
            "developeralphazed/alphazed-alqosh": "python3 scripts/ci/promote.py <sha> --apply"}

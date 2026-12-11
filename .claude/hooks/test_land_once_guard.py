@@ -39,6 +39,11 @@ class LandOnceGuard(unittest.TestCase):
         ):
             self.assertEqual(run(event), 2, event)
 
+    def test_every_kit_repository_is_guarded(self):
+        for slug in ("ZGTR/foundry-identity", "ZGTR/foundry-library-graph", "ZGTR/foundry-performance-ledger",
+                     "ZGTR/mshaker-shepherd-workspace"):
+            self.assertEqual(run(bash("git push origin develop:main", checkout(slug))), 2, slug)
+
     def test_allows(self):
         web = checkout("ZGTR/foundry-webapps")
         for event in (
